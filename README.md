@@ -1,6 +1,8 @@
 ## Guess the Number Game 🎲
 
-A simple yet fun command-line game written in C where you have to guess a randomly generated number. Test your luck and deduction skills across three different difficulty levels\!
+A simple yet fun command-line game written in C where you have to guess a randomly generated number. Test your luck and deduction skills across three different difficulty levels\! This game was built by me when I had just started my **coding journey. The best part? I created this entire project **on my mobile phone**, typing everything manually without any fancy setup.
+
+It’s simple, nostalgic, and one of the projects that motivated me to keep learning programming.
 
 -----
 
